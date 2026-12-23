@@ -4,7 +4,7 @@ includedir=@CMAKE_INSTALL_FULL_INCLUDEDIR@/orbital-webkit
 
 Name: orbital-webkit
 Description: WebKit for Dot
-URL: https://github.com/dot-linux/dot-webkit
+URL: https://github.com/dot-linux/orbital-webkit
 Version: @PROJECT_VERSION@
 Libs: -L${libdir} -ldot-webkit
 Cflags: -I${includedir}
