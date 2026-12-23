@@ -14,7 +14,7 @@ list(REMOVE_ITEM WebKit_SOURCES
     NetworkProcess/cache/NetworkCacheIOChannelCurl.cpp
 )
 
-set(WebKit_OUTPUT_NAME dot-webkit)
+set(WebKit_OUTPUT_NAME orbital-webkit)
 set(WebProcess_OUTPUT_NAME DotWebProcess)
 set(NetworkProcess_OUTPUT_NAME DotNetworkProcess)
 
@@ -205,16 +205,16 @@ if (USE_GSTREAMER)
     )
 endif ()
 
-configure_file(dot-webkit.pc.in ${CMAKE_BINARY_DIR}/dot-webkit.pc @ONLY)
-install(FILES "${CMAKE_BINARY_DIR}/dot-webkit.pc"
+configure_file(orbital-webkit.pc.in ${CMAKE_BINARY_DIR}/orbital-webkit.pc @ONLY)
+install(FILES "${CMAKE_BINARY_DIR}/orbital-webkit.pc"
     DESTINATION "${LIB_INSTALL_DIR}/pkgconfig"
 )
 
 install(DIRECTORY "${WebKit_FRAMEWORK_HEADERS_DIR}/WebKit"
-    DESTINATION "${CMAKE_INSTALL_FULL_INCLUDEDIR}/dot-webkit"
+    DESTINATION "${CMAKE_INSTALL_FULL_INCLUDEDIR}/orbital-webkit"
     FILES_MATCHING PATTERN "*.h"
 )
 install(DIRECTORY "${JavaScriptCore_FRAMEWORK_HEADERS_DIR}/JavaScriptCore"
-    DESTINATION "${CMAKE_INSTALL_FULL_INCLUDEDIR}/dot-webkit"
+    DESTINATION "${CMAKE_INSTALL_FULL_INCLUDEDIR}/orbital-webkit"
     FILES_MATCHING PATTERN "*.h"
 )

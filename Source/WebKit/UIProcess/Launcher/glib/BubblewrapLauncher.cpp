@@ -74,7 +74,7 @@ static int memfd_create(const char* name, unsigned flags)
 #elif PLATFORM(WPE)
 #define BASE_DIRECTORY "wpe"
 #elif PLATFORM(DOT)
-#define BASE_DIRECTORY "dot-webkit"
+#define BASE_DIRECTORY "orbital-webkit"
 #endif
 
 namespace WebKit {

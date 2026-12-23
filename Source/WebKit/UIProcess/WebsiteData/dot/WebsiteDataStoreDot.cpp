@@ -16,7 +16,7 @@ static String programName()
     auto name = FileSystem::currentExecutableName();
     if (!name.isNull() && name.length())
         return FileSystem::stringFromFileSystemRepresentation(name.data());
-    return "dot-webkit"_s;
+    return "orbital-webkit"_s;
 }
 
 const String& WebsiteDataStore::defaultBaseCacheDirectory()
