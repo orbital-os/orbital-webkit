@@ -84,7 +84,7 @@ public:
 #elif PLATFORM(WPE)
     static ASCIILiteral wpeType() { return "org.wpewebkit.WebKit.custom-pasteboard-data"_s; }
 #elif PLATFORM(DOT)
-    static ASCIILiteral dotType() { return "org.dot.WebKit.custom-pasteboard-data"_s; }
+    static ASCIILiteral dotType() { return "org.orbital.WebKit.custom-pasteboard-data"_s; }
 #endif
 
     void forEachType(NOESCAPE const Function<void(const String&)>&) const;
